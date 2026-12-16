@@ -137,9 +137,6 @@
             const payloadUrl =
               "https://cdn.jsdelivr.net/gh/igivefree-unblockers/brew-feed@HEAD/app.html";
 
-            // Let the complete APStudy page render first, then begin the remote request.
-            await new Promise(resolve => setTimeout(resolve, 10000));
-
             function decodePayload(sourceText) {
               // jsDelivr is currently returning a JavaScript wrapper whose
               // atob() argument contains the actual HTML document.
